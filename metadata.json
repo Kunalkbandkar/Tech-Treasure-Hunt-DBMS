@@ -1,0 +1,6 @@
+{
+  "name": "TECH TREASURE HUNT – The Digital Adventure",
+  "description": "An interactive educational adventure game for mastering Database Management Systems and SQL through four illustrated expedition biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
